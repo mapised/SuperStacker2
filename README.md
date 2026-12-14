@@ -9,8 +9,6 @@ Libraries used: [Menori](https://github.com/rozenmad/Menori), [tween.lua](https:
 
 ---
 
-![definitely not stolen](preview.png)
-
 New and improved Cone Stacker! 
 - New and improved graphics!
 - Leaderboard! (Server shared with [ConeStackerJ](https://github.com/Minecraftalus/ConeStackerJ), hosted by [Minecraftalus](https://github.com/Minecraftalus))
@@ -18,5 +16,9 @@ New and improved Cone Stacker!
 - So much fun!
 - So many settings!
 - Available in three different languages! (French, Spanish)
+
+---
+
+![](preview.png)
 
 ---
